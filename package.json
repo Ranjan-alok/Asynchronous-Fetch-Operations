@@ -1,0 +1,9 @@
+{
+  "name": "library-management-ui",
+  "version": "1.0.0",
+  "description": "Mobile-first layout and touch-adaptation module for a Library Management System catalog.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/libraryLayout.test.js"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "breakpoints": {
+    "tablet": 768,
+    "desktop": 1024
+  },
+  "touch": {
+    "minTargetPx": 44,
+    "swipeThresholdPx": 50
+  },
+  "library": {
+    "maxLoanDays": 14,
+    "itemsPerPageMobile": 6,
+    "itemsPerPageDesktop": 18
+  }
+}
